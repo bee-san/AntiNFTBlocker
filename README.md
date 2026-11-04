@@ -1,3 +1,5 @@
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 This is a fork of an extension that blocks NFTs, but instead it blocks people who do not have NFT profile pics.
 
 Below is the rest of the readme idk 
